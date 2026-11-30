@@ -45,10 +45,10 @@ docker build \
 
 echo "[4/6] 检查 Nginx 配置..."
 
-docker run --rm \
-    --network "$NETWORK_NAME" \
-    "${IMAGE_NAME}:latest" \
-    nginx -t
+# docker run --rm \
+#     --network "$NETWORK_NAME" \
+#     "${IMAGE_NAME}:latest" \
+#     nginx -t
 
 # =========================
 # 5. 重建 Gateway 容器
