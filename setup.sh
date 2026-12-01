@@ -77,6 +77,8 @@ echo "[6/6] 检查运行状态..."
 
 sleep 2
 
+docker image prune -f
+
 docker ps --filter "name=$APP_NAME"
 
 echo "================================"
